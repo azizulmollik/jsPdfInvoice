@@ -29,6 +29,7 @@ yarn-error.log
 .history/*
 
 # Miscellaneous
+/.angular
 /.angular/cache
 .sass-cache/
 /connect.lock
@@ -38,5 +39,8 @@ testem.log
 /typings
 
 # System files
+.env
 .DS_Store
+npm-debug.log*
+yarn-error.log*
 Thumbs.db
